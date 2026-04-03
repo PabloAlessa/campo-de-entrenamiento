@@ -1,0 +1,16 @@
+body{
+    background-color: #1b1b1b;
+} 
+
+div{
+    background-color: #727272;
+    border: 2px solid #FFFFFF;
+    align-self: center;
+    margin: 10%;
+    padding: 15px;
+}
+
+img{
+    height: 100px;
+    width: auto;
+}
